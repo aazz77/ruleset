@@ -43,7 +43,6 @@ payload:
   - +.todetect.cn
   - +.whatip.cn
   - +.whatismyip.com.cn
-  - +.whois.pconline.com.cn
   - ip.3322.net
   - ip.gymcalc.cn
   - ip.kutool.com
@@ -53,3 +52,4 @@ payload:
   - ipv6test.wcode.net
   - mip.chinaz.com
   - v6test.ipgg.cn
+  - whois.pconline.com.cn

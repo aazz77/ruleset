@@ -128,6 +128,7 @@ payload:
   - +.310win.com
   - +.315che.com
   - +.315dian.com
+  - +.315jiage.cn
   - +.3234.com
   - +.32r.com
   - +.3304399.com
@@ -150,6 +151,7 @@ payload:
   - +.360aiyi.com
   - +.360chou.com
   - +.360daikuan.com
+  - +.360dlcdn.com
   - +.360doc.com
   - +.360huzhubao.com
   - +.360jie.com
@@ -164,6 +166,7 @@ payload:
   - +.360safe.com
   - +.360scdn.com
   - +.360shouji.com
+  - +.360shuke.com
   - +.360sjyh.cn
   - +.360so.com
   - +.360sou.cn
@@ -284,7 +287,9 @@ payload:
   - +.52ppt.com
   - +.52youzai.com
   - +.52z.com
+  - +.53inside.com
   - +.53kf.com
+  - +.53zaixian.com
   - +.55.com
   - +.55555.ink
   - +.5566ua.com
@@ -346,6 +351,7 @@ payload:
   - +.7moor-fs1.com
   - +.7moor.com
   - +.7po.com
+  - +.7road.com
   - +.7sef.com
   - +.7x24cc.com
   - +.7xdown.com
@@ -389,6 +395,7 @@ payload:
   - +.9553.com
   - +.95598.cn
   - +.95598pay.com
+  - +.95ykf.com
   - +.962.net
   - +.9718.com
   - +.97ting.com
@@ -815,6 +822,8 @@ payload:
   - +.baofeng.net
   - +.baomitu.com
   - +.baoxianshichang.com
+  - +.baoxuexi.cn
+  - +.baoxuexiedu.com
   - +.baozou.com
   - +.baozoumanhua.com
   - +.base.api.my7v.com
@@ -1028,6 +1037,7 @@ payload:
   - +.cardbaobao.com
   - +.carnoc.com
   - +.cas.cn
+  - +.casarte.com
   - +.cbern.com.cn
   - +.cbinews.com
   - +.cbjq.com
@@ -1045,6 +1055,7 @@ payload:
   - +.cctime.com
   - +.cctv.cn
   - +.cctv.com
+  - +.cctv.com.cn
   - +.cctv4g.com
   - +.cctvlib.cn
   - +.cctvlib.com.cn
@@ -1119,6 +1130,7 @@ payload:
   - +.changdunovel.com
   - +.changyan.com
   - +.changyou.com
+  - +.chanpay.com
   - +.chaojituzi.net
   - +.chaonei.com
   - +.chaoxing.cc
@@ -1184,6 +1196,7 @@ payload:
   - +.chinaexpressair.com
   - +.chinafix.com
   - +.chinafph.com
+  - +.chinahpsy.com
   - +.chinahr.com
   - +.chinahtz.com
   - +.chinakaoyan.com
@@ -1304,12 +1317,14 @@ payload:
   - +.cloudfront-cn.net
   - +.cloudfront-test.cn
   - +.cloudfront.cn
+  - +.cloudpnr.com
   - +.cloudxns.com
   - +.cls.cn
   - +.cma.cn
   - +.cmbc.com.cn
   - +.cmcm.com
   - +.cmcmcdn.com
+  - +.cmgadx.com
   - +.cmpassport.com
   - +.cn-cdn1.skymansion.net
   - +.cn.bing.com
@@ -1386,6 +1401,8 @@ payload:
   - +.connectcommerce.com.cn
   - +.connectedcommerce.cn
   - +.contentchina.com
+  - +.coocaa.com
+  - +.coocaatv.com
   - +.cookicut.com
   - +.coolab.top
   - +.coolapk.com
@@ -1448,6 +1465,7 @@ payload:
   - +.crsky.com
   - +.cryuantafund.com
   - +.cs.com.cn
+  - +.csair.cn
   - +.csair.com
   - +.csbew.com
   - +.csco.com.cn
@@ -1589,6 +1607,7 @@ payload:
   - +.datayi.cn
   - +.daton.com.cn
   - +.dayainfo.com
+  - +.dayi.org.cn
   - +.dayin8.com
   - +.dayoo.com
   - +.daytx.cn
@@ -1636,6 +1655,8 @@ payload:
   - +.deepinos.org
   - +.deepseek.com
   - +.deepseeksvc.com
+  - +.deli-tools.com
+  - +.delicloud.com
   - +.dell-alw.com
   - +.dell-brand.com
   - +.dell.com.cn
@@ -1656,6 +1677,7 @@ payload:
   - +.dgphospital.com
   - +.dgtle.com
   - +.dgzq.com.cn
+  - +.dhrest.com
   - +.dhsvc.cn
   - +.dianchacha.com
   - +.diandao.org
@@ -1834,6 +1856,7 @@ payload:
   - +.dxmstatic.com
   - +.dxmyqh.com
   - +.dxpmedia.com
+  - +.dxsbb.com
   - +.dxy.cn
   - +.dxy.com
   - +.dxycdn.com
@@ -1916,6 +1939,8 @@ payload:
   - +.eduu.com
   - +.eduuu.com
   - +.eduyun.cn
+  - +.eebbk.com
+  - +.eebbk.net
   - +.eefcdn.com
   - +.eefocus.com
   - +.eeo.com.cn
@@ -1958,6 +1983,7 @@ payload:
   - +.etnetchina.com.cn
   - +.ets100.com
   - +.everbright.com
+  - +.everisker.com
   - +.evolife.cn
   - +.ewdcloud.com
   - +.eword.cn
@@ -2413,6 +2439,7 @@ payload:
   - +.haidubooks.com
   - +.haier.com
   - +.haier.net
+  - +.haiercash.com
   - +.haiersmarthomes.com
   - +.hailuoai.com
   - +.hainanairlines.com
@@ -2428,6 +2455,7 @@ payload:
   - +.hanqiuming888.com
   - +.hanyi.com
   - +.hanyi.com.cn
+  - +.hanyuguoxue.com
   - +.hao123.com
   - +.hao123img.com
   - +.hao222.com
@@ -2639,8 +2667,10 @@ payload:
   - +.huajiao.com
   - +.huajingsec.com
   - +.huajinsc.cn
+  - +.hualingdq.com.cn
   - +.hualv.com
   - +.huangyuhui.net
+  - +.huanle.com
   - +.huanleguang.com
   - +.huanqiu.com
   - +.huanqiucdn.cn
@@ -2653,6 +2683,7 @@ payload:
   - +.huazhucorp.com
   - +.hubeidaily.net
   - +.hugecore.net
+  - +.huifu.com
   - +.huijiaoyun.com
   - +.huijistatic.com
   - +.huijiwiki.com
@@ -3084,6 +3115,7 @@ payload:
   - +.jsfund.cn
   - +.jsj.top
   - +.jslife.net
+  - +.jslink.com
   - +.jsrdgg.com
   - +.jsterp.cn
   - +.jstv.com
@@ -3236,6 +3268,7 @@ payload:
   - +.klingai.com
   - +.klpbbs.com
   - +.kmeila.com
+  - +.kmf.com
   - +.knet.cn
   - +.knewsmart.com
   - +.knownsec.com
@@ -3266,6 +3299,7 @@ payload:
   - +.ksyuncdn.com
   - +.ksyungslb.com
   - +.ktv.com
+  - +.ku25.com
   - +.ku6.com
   - +.ku6cdn.com
   - +.ku6img.com
@@ -3378,6 +3412,7 @@ payload:
   - +.ld246.com
   - +.ldmnq.com
   - +.le.com
+  - +.leader.com.cn
   - +.leagueoflegends.cn
   - +.leangoo.com
   - +.leanote.com
@@ -3438,6 +3473,7 @@ payload:
   - +.letvcdn.com
   - +.letvimg.com
   - +.leyuansu.com
+  - +.lezi.com
   - +.lg3000.top
   - +.lgstatic.com
   - +.lhzq.com
@@ -3484,6 +3520,7 @@ payload:
   - +.listenai.com
   - +.litessl.cn
   - +.litessl.com
+  - +.littleswan.com
   - +.liulanqi.net
   - +.liulishuo.com
   - +.liunn.com
@@ -3523,6 +3560,7 @@ payload:
   - +.lotpc.com
   - +.louisvuitton.cn
   - +.loupan.com
+  - +.lovengame.com
   - +.lovestu.com
   - +.loveutips.com
   - +.lpl.com.cn
@@ -3560,6 +3598,7 @@ payload:
   - +.lxway.com
   - +.lxzjjt.cn
   - +.lxzjjt.com
+  - +.lxzwedu.com
   - +.ly.com
   - +.lyihub.com
   - +.lync.cn
@@ -3666,6 +3705,8 @@ payload:
   - +.meipian.cn
   - +.meipian.me
   - +.meiqia.com
+  - +.meiqiacloud.com
+  - +.meiqiausercontent.com
   - +.meishichina.com
   - +.meishitx.com
   - +.meitu.com
@@ -3676,6 +3717,7 @@ payload:
   - +.meituxiuxiu.com
   - +.meiwulist.com
   - +.meiyan.com
+  - +.meizgd.com
   - +.meizu.cn
   - +.meizu.com
   - +.meloong.com
@@ -3837,6 +3879,8 @@ payload:
   - +.mting.info
   - +.mtyun.com
   - +.mucang.cn
+  - +.mucfc.com
+  - +.muchong.com
   - +.mugeda.com
   - +.muji.com.cn
   - +.mukewang.com
@@ -3856,6 +3900,7 @@ payload:
   - +.my7v.com
   - +.mybank.cn
   - +.mycloudnas.com
+  - +.mydigit.cn
   - +.mydown.com
   - +.mydrivers.com
   - +.mygolbs.com
@@ -3893,6 +3938,7 @@ payload:
   - +.natfrp.com
   - +.nattest-china.com
   - +.nbd.com.cn
+  - +.nbdeli.cn
   - +.nbdeli.com
   - +.ncss.cn
   - +.ncss.org.cn
@@ -4033,6 +4079,7 @@ payload:
   - +.ofweek.com
   - +.oi-wiki.com
   - +.oicq88.com
+  - +.okii.com
   - +.okjike.com
   - +.okjk.co
   - +.oklink.com
@@ -4091,6 +4138,7 @@ payload:
   - +.pan.quark.cn
   - +.pan.xunlei.com
   - +.panasonic.cn
+  - +.pantum.cn
   - +.paopaoche.net
   - +.papegames.cn
   - +.papegames.com
@@ -4259,6 +4307,8 @@ payload:
   - +.qichamao.com
   - +.qie.tv
   - +.qifeiye.com
+  - +.qifu.com
+  - +.qifu.tech
   - +.qihoo.com
   - +.qihoo.net
   - +.qihuapi.cn
@@ -4393,6 +4443,7 @@ payload:
   - +.resset.com
   - +.right.com.cn
   - +.rmbgame.net
+  - +.robam.com
   - +.robomaster.com
   - +.roboneo.com
   - +.roborock.com
@@ -4403,6 +4454,7 @@ payload:
   - +.rongdeji.cn
   - +.rongechain.com
   - +.ronghub.com
+  - +.ronshen.com.cn
   - +.roomeet.cn
   - +.route53.cn
   - +.routewize.com
@@ -4427,6 +4479,7 @@ payload:
   - +.runoob.com
   - +.ruseer.com
   - +.ruubypay.com
+  - +.ruyi.cn
   - +.rwkv.cn
   - +.rwkv.com
   - +.rzrc114.com
@@ -4447,6 +4500,7 @@ payload:
   - +.sandai.net
   - +.sandisk.cn
   - +.sangfor.com.cn
+  - +.sanguosha.cn
   - +.sanguosha.com
   - +.sankuai.com
   - +.sanweihou.com
@@ -4500,6 +4554,7 @@ payload:
   - +.seewo.com
   - +.segmentfault.com
   - +.segwayrobotics.com
+  - +.sekorm.com
   - +.senachina.com
   - +.sencdn.com
   - +.seniverse.com
@@ -4551,6 +4606,7 @@ payload:
   - +.shelter-china.com
   - +.shelterdome.net
   - +.shengdaosoft.com
+  - +.shengfm.cn
   - +.shengpay.com
   - +.shengqugames.com
   - +.shengwang.cn
@@ -4566,6 +4622,7 @@ payload:
   - +.shidianbaike.com
   - +.shifen.com
   - +.shihuo.cn
+  - +.shihuocdn.cn
   - +.shijiexia.com
   - +.shimo.im
   - +.shimonote.com
@@ -4579,6 +4636,7 @@ payload:
   - +.shobserver.com
   - +.shopee.cn
   - +.shopeesz.com
+  - +.shoprobam.com
   - +.shopss.com
   - +.shoujihuifu.com
   - +.shouqianba.com
@@ -4627,7 +4685,9 @@ payload:
   - +.skycn.com
   - +.skypixel.com
   - +.skyworth.com
+  - +.skyworthbox.com
   - +.skyworthdigital.com
+  - +.skyworthiot.com
   - +.skywt.cn
   - +.sl916.com
   - +.sleeplesshorizon.cn
@@ -4678,6 +4738,7 @@ payload:
   - +.sovcloud-static.cn
   - +.sovcloud-usercontent.cn
   - +.sovcloud.cn
+  - +.sparke.cn
   - +.sparkletour.com
   - +.spdb.com.cn
   - +.speed.neu6.edu.cn
@@ -4749,6 +4810,7 @@ payload:
   - +.stointl.com
   - +.stosolution.com
   - +.study360.com.cn
+  - +.stzy.com
   - +.sui.com
   - +.sukasuka.cn
   - +.sumkoo.cn
@@ -5071,6 +5133,7 @@ payload:
   - +.ubssdic.com
   - +.ubuntukylin.com
   - +.ucbug.com
+  - +.uce.cn
   - +.ucg.cn
   - +.ucgslb.cn
   - +.ucgslb.com
@@ -5128,7 +5191,9 @@ payload:
   - +.umetrip.com
   - +.umetrip.com.cn
   - +.umetrip.net.cn
+  - +.umfintech.com
   - +.umiwi.com
+  - +.umpay.com
   - +.unaming.cn
   - +.unaming.info
   - +.unaming.net
@@ -5206,10 +5271,12 @@ payload:
   - +.vhengdata.com
   - +.viayoo.com
   - +.vic18.com
+  - +.vidda.tv
   - +.videocc.net
   - +.videojj.com
   - +.vijos.org
   - +.vip.com
+  - +.vipbaihe.com
   - +.vipbcw.com
   - +.vipexam.org
   - +.vipstatic.com
@@ -5236,6 +5303,7 @@ payload:
   - +.wallstreetcn.com
   - +.walmart.cn
   - +.wamawama.com
+  - +.wan.com
   - +.wanfangdata.com.cn
   - +.wangniuwms.com
   - +.wangsu.com
@@ -5279,6 +5347,7 @@ payload:
   - +.weidian.com
   - +.weilaicaijing.com
   - +.weilaiyunxiao.com
+  - +.weiling.cn
   - +.weimob.com
   - +.weimobdc.com
   - +.weiphone.net
@@ -5290,6 +5359,7 @@ payload:
   - +.wenjuan.com
   - +.wenkeju.com
   - +.wenkub.com
+  - +.wenming.cn
   - +.wenmingban.com
   - +.wenpai.org
   - +.wenshushu.cn
@@ -5443,6 +5513,7 @@ payload:
   - +.xdtool.com
   - +.xdwan.com
   - +.xedge.cc
+  - +.xeknow.com
   - +.xesimg.com
   - +.xf-fund.com
   - +.xfdown.com
@@ -5466,6 +5537,7 @@ payload:
   - +.xiaochuanyun.com
   - +.xiaodutv.com
   - +.xiaoe-tech.com
+  - +.xiaoeknow.com
   - +.xiaogouh5.com
   - +.xiaoheihe.cn
   - +.xiaohuanxiong.com
@@ -5480,6 +5552,7 @@ payload:
   - +.xiaomengai.com
   - +.xiaomimimo.com
   - +.xiaomingtaiji.com
+  - +.xiaopaitech.com
   - +.xiaopeng.com
   - +.xiaoting.com
   - +.xiaoxiongxitong.com
@@ -5532,6 +5605,7 @@ payload:
   - +.xkw.com
   - +.xlcx.cn
   - +.xmcdn.com
+  - +.xmcimg.com
   - +.xmhouse.com
   - +.xmoj.tech
   - +.xn--7hvy28f.cn
@@ -5689,6 +5763,7 @@ payload:
   - +.ynjtyiptv.cn
   - +.ynsj001.com
   - +.yocajr.com
+  - +.yokagames.com
   - +.yokaverse.com
   - +.yoma.cn
   - +.yonyou.com
@@ -5699,6 +5774,7 @@ payload:
   - +.youba.com
   - +.youbianku.com
   - +.youboy.com
+  - +.youcash.com
   - +.youhua.com
   - +.youjiao.com
   - +.youke.co
@@ -5730,6 +5806,7 @@ payload:
   - +.ysepay.com
   - +.ysjf.com
   - +.yslyhr.com
+  - +.yspapp.cn
   - +.yst.com.cn
   - +.ystbds.com
   - +.ysten.com
@@ -5986,11 +6063,13 @@ payload:
   - +.zsyyb.cn
   - +.zszq.com
   - +.zt-express.com
+  - +.zt-g.com
   - +.zte.com.cn
   - +.ztedevices.com
   - +.ztemall.com
   - +.ztems.com
   - +.ztfsec.com
+  - +.ztgame.com
   - +.zto.cn
   - +.zto.com
   - +.zto.net

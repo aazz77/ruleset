@@ -3,7 +3,6 @@ payload:
   - +.baidu
   - +.shouji
   - +.sohu
-  - +.xihuan
   - +.yun
   - +.0033.cn
   - +.00cdn.com
@@ -397,6 +396,7 @@ payload:
   - +.95598pay.com
   - +.95ykf.com
   - +.962.net
+  - +.96225.com
   - +.9718.com
   - +.97ting.com
   - +.99166.com
@@ -938,6 +938,7 @@ payload:
   - +.bjd.com.cn
   - +.bjinfobank.com
   - +.bjnews.com.cn
+  - +.bjsubway.com
   - +.bjyouth.net
   - +.bkchina.cn
   - +.bkeconomy.com
@@ -1517,6 +1518,7 @@ payload:
   - +.ctrender.com
   - +.ctsbw.com
   - +.ctsec.com
+  - +.cttic.cn
   - +.ctvpost.com
   - +.ctwcdn.cn
   - +.ctxcdn.cn
@@ -1560,6 +1562,8 @@ payload:
   - +.cyber-bay.cn
   - +.cyber-bay.com.cn
   - +.cybtc.com
+  - +.cyctapp.cn
+  - +.cyctapp.com
   - +.cydiabc.top
   - +.cyol.com
   - +.cyol.net
@@ -1754,6 +1758,7 @@ payload:
   - +.dongchediapp.com
   - +.dongdianqiu.com
   - +.dongguantoday.com
+  - +.dongguantong.com.cn
   - +.dongjiao.cc
   - +.dongjiaoapp.com
   - +.dongqiudi.com
@@ -2090,6 +2095,7 @@ payload:
   - +.flyme.com
   - +.flymeauto.com
   - +.fm365.com
+  - +.fmetro.net
   - +.fn-mart.com
   - +.fnjiasu.com
   - +.fnnas.com
@@ -2203,6 +2209,7 @@ payload:
   - +.fxxz.com
   - +.fzaqjy.com
   - +.fzfinancing.com
+  - +.fzmtr.com
   - +.fzwqq.com
   - +.g.cn
   - +.g3.letv.com
@@ -2237,6 +2244,7 @@ payload:
   - +.gdctyiptv.cn
   - +.gdjdxy.com
   - +.gdliontech.com
+  - +.gdpass.com
   - +.gdrc.com
   - +.geekbang.org
   - +.geekpark.net
@@ -2423,9 +2431,15 @@ payload:
   - +.gzctyiptv.cn
   - +.gzjkoa.com
   - +.gzlzfm.com
+  - +.gzmtr.cc
+  - +.gzmtr.cn
+  - +.gzmtr.com
+  - +.gzmtrticket.com
   - +.gztv.com
   - +.gzurl.cn
   - +.gzwanju.com
+  - +.gzyct.com
+  - +.gzyctyxgs.cn
   - +.gzyowin.com
   - +.h3c.com
   - +.h5uc.com
@@ -2565,6 +2579,7 @@ payload:
   - +.hlgdata.com
   - +.hlzqgs.com
   - +.hm.com.cn
+  - +.hmhpay.com
   - +.hn-cbec.com
   - +.hnacargo.com
   - +.hnair.com
@@ -2741,6 +2756,11 @@ payload:
   - +.hytung.cn
   - +.hzdtv.tv
   - +.hzman.net
+  - +.hzmetro.cn
+  - +.hzmetro.com
+  - +.hzmetro.com.cn
+  - +.hzmetro.net
+  - +.i-amtr.com
   - +.i2oo.cn
   - +.i360mall.com
   - +.i3839.com
@@ -3507,6 +3527,7 @@ payload:
   - +.lingkou.cn
   - +.lingkou.com
   - +.lingkou.xyz
+  - +.lingnanpass.com
   - +.lingxigames.com
   - +.lingxing.com
   - +.linka2a.net
@@ -3877,6 +3898,8 @@ payload:
   - +.mtime.cn
   - +.mtime.com
   - +.mting.info
+  - +.mtr.bj.cn
+  - +.mtrsz.com.cn
   - +.mtyun.com
   - +.mucang.cn
   - +.mucfc.com
@@ -4588,6 +4611,7 @@ payload:
   - +.shang360.com
   - +.shangc.net
   - +.shanghaidisneyresort.com
+  - +.shanghaipass.com.cn
   - +.shanghairc.com
   - +.shanghongbei.com
   - +.shangshi360.com
@@ -4614,6 +4638,7 @@ payload:
   - +.shengyizhuanjia.com
   - +.shenmayouxi.com
   - +.shenzhenair.com
+  - +.shenzhenmc.com
   - +.shenzhentong.com
   - +.sheui.com
   - +.shfft.com
@@ -4868,6 +4893,8 @@ payload:
   - +.szhk.com
   - +.szjlc.cn
   - +.szlcsc.com
+  - +.szlhtram.com
+  - +.szmc.net
   - +.sznews.com
   - +.szpgm.com
   - +.szse.cn
@@ -5606,9 +5633,14 @@ payload:
   - +.xlcx.cn
   - +.xmcdn.com
   - +.xmcimg.com
+  - +.xmecard.com
+  - +.xmgdjt.com.cn
+  - +.xmgdjt.net
+  - +.xmgdjt.net.cn
   - +.xmhouse.com
   - +.xmoj.tech
   - +.xn--7hvy28f.cn
+  - +.xn--ces58mzziik1c.com
   - +.xn--czrs0t4phtr3a.cn
   - +.xn--fiq53l6wcx3kp9bc7joo6apn8a.cn
   - +.xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s
@@ -5676,6 +5708,7 @@ payload:
   - +.yamaxun.cn
   - +.yamibo.com
   - +.yandex-ad.cn
+  - +.yangct.cn
   - +.yangkeduo.com
   - +.yangshipin.cn
   - +.yangtse.com
@@ -5799,6 +5832,7 @@ payload:
   - +.youzhiyouxing.com
   - +.youzu.com
   - +.yoyojie.com
+  - +.yoyoticket.com
   - +.yoyou.com
   - +.ypppt.com
   - +.yrz.name

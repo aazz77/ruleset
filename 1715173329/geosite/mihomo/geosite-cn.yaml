@@ -443,7 +443,11 @@ payload:
   - +.activity-zhendingtech.com
   - +.acwifi.net
   - +.acwing.com
+  - +.ad-cdn.qingting.fm
+  - +.ad-cdn.qtfm.cn
   - +.ad.cctv.com
+  - +.ad.qingting.fm
+  - +.ad.qtfm.cn
   - +.ad.tencentmusic.com
   - +.adacpp.com
   - +.adbehavior.ximalaya.com
@@ -454,6 +458,8 @@ payload:
   - +.adidas.com.cn
   - +.adidasspecialtysports.cn
   - +.adkwai.com
+  - +.adlaunch.qingting.fm
+  - +.adlaunch.qtfm.cn
   - +.admin5.com
   - +.admincdn.com
   - +.adnet.sohu.com
@@ -4356,6 +4362,7 @@ payload:
   - +.qingstor.com
   - +.qingting.fm
   - +.qingtingai.net
+  - +.qingtingfm.com
   - +.qiniu.com
   - +.qiniucdn.com
   - +.qiniudn.com

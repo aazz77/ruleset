@@ -20,19 +20,17 @@ payload:
     - rtlog3-applog.fqnovel.com
     - rtlog5-applog-hl.fqnovel.com
     - rtlog5-applog.fqnovel.com
-    - +.adbkwai.com
-    - +.adkwai.com
-    - +.adukwai.com
-    - +.e.kuaishou.cn
-    - +.e.kuaishou.com
-    - log-sdk.gifshow.com
-    - wlog.kuaishou.com
-    - apilog-web.acfun.cn
     - +.apple.www.letv.com
     - +.ark.letv.com
     - +.dc.letv.com
     - +.g3.letv.com
     - +.log-upload.mihoyo.com
+    - +.ad-cdn.qingting.fm
+    - +.ad-cdn.qtfm.cn
+    - +.ad.qingting.fm
+    - +.ad.qtfm.cn
+    - +.adlaunch.qingting.fm
+    - +.adlaunch.qtfm.cn
     - +.ad.tencentmusic.com
     - +.adstats.tencentmusic.com
     - +.monitor.music.qq.com
@@ -51,9 +49,11 @@ payload:
     - +.ja1.gamersky.com
     - +.ja2.gamersky.com
     - +.wmbd.gamersky.com
-    - +.ad-cdn.qingting.fm
-    - +.ad-cdn.qtfm.cn
-    - +.ad.qingting.fm
-    - +.ad.qtfm.cn
-    - +.adlaunch.qingting.fm
-    - +.adlaunch.qtfm.cn
+    - +.adbkwai.com
+    - +.adkwai.com
+    - +.adukwai.com
+    - +.e.kuaishou.cn
+    - +.e.kuaishou.com
+    - log-sdk.gifshow.com
+    - wlog.kuaishou.com
+    - apilog-web.acfun.cn

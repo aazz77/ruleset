@@ -1,6 +1,6 @@
 payload:
-    - +.leagueoflegends.cn
-    - +.lpl.com.cn
+    - gog.qtlglb.com
+    - +.xboxlive.cn
     - +.steamserver.net
     - +.steamusercontent.com
     - +.csgo.com.cn
@@ -20,9 +20,9 @@ payload:
     - xz.pphimalayanrt.com
     - +.steamchina.com
     - +.gstore.val.manlaxy.com
-    - gog.qtlglb.com
+    - +.leagueoflegends.cn
+    - +.lpl.com.cn
     - +.yostar.cn
-    - +.xboxlive.cn
     - +.bluearchive-cn.com
     - +.legendofzelda.cn
     - +.legendofzelda.com.cn

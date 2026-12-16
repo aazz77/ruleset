@@ -190,6 +190,7 @@ payload:
   - +.doubleclick-cn.net
   - +.doubleclick.cn
   - +.doubleclick.com
+  - +.doubleclick.ne.jp
   - +.doubleclick.net
   - +.episodic.com
   - +.fastlane.ci
@@ -674,6 +675,7 @@ payload:
   - +.xn--p8j9a0d9c9a.xn--q9jyb4c
   - +.xplr.co
   - +.youtu.be
+  - +.youtube-3rd-party.com
   - +.youtube-nocookie.com
   - +.youtube.ae
   - +.youtube.al

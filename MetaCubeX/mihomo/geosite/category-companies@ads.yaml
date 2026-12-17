@@ -1,57 +1,11 @@
 payload:
-    - +.samsungadhub.com
-    - +.samsungads.com
-    - +.e.mindbox.ru
-    - +.g.mindbox.ru
-    - +.s.mindbox.ru
-    - api-js.mindbox.ru
-    - api-ru.mindbox.cloud
-    - api-staging.mindbox.ru
-    - api.mindbox.cloud
-    - api.mindbox.ru
-    - sentry.mindbox.ru
-    - sentry.popmechanic.ru
-    - sentry.hetzner.company
-    - api-eu.carrotquest.app
-    - api-eu.carrotquest.io
-    - api-ru.carrotquest.app
-    - api-ru.carrotquest.io
-    - api-secure.carrotquest.app
-    - api-secure.carrottrack.app
-    - api.carrotquest.app
-    - api.carrotquest.io
-    - api.carrottrack.app
-    - api.dashly.app
-    - api.dashlytrack.app
-    - +.graph.instagram.com
-    - +.graph-fallback.instagram.com
-    - +.analytics.facebook.com
-    - +.facebookads.com
-    - +.pixel.facebook.com
-    - +.advertising.adobe.com
-    - +.demdex.net
-    - +.tubemogul.com
-    - +.advertising.apple.com
-    - +.api-adservices.apple.com
-    - +.iadsdk.apple.com
-    - +.iad.apple.com
-    - +.qwapi.com
-    - +.a.mts.ru
-    - +.obs.mts.ru
     - +.clarity.ms
     - +.microsoftads.com
     - +.msads.net
     - +.nelreports.net
-    - +.bingads.com
     - +.browser.events.data.msn.cn
     - +.browser.events.data.msn.com
-    - +.ads-api.duolingo.com
-    - +.analytics.vpc.duolingo.com
-    - +.metrics.duolingo.com
-    - sentry.iptv.rt.ru
-    - +.ads.yahoo.com
-    - +.gemini.yahoo.com
-    - +.ysm.yahoo.com
+    - +.bingads.com
     - +.2mdn-cn.net
     - +.2mdn.net
     - +.admob-cn.com
@@ -107,8 +61,34 @@ payload:
     - +.urchin.com
     - analytics.google.com
     - +.ads.youtube.com
-    - ads-img.mozilla.org
-    - ads.mozilla.org
+    - +.snapads.com
+    - +.advertising.apple.com
+    - +.api-adservices.apple.com
+    - +.iadsdk.apple.com
+    - +.iad.apple.com
+    - +.qwapi.com
+    - +.a.mts.ru
+    - +.obs.mts.ru
+    - +.amazon-adsystem.com
+    - +.serving-sys.com
+    - sentry.hetzner.company
+    - +.graph.instagram.com
+    - +.graph-fallback.instagram.com
+    - +.analytics.facebook.com
+    - +.facebookads.com
+    - +.pixel.facebook.com
+    - sentry.iptv.rt.ru
+    - api-eu.carrotquest.app
+    - api-eu.carrotquest.io
+    - api-ru.carrotquest.app
+    - api-ru.carrotquest.io
+    - api-secure.carrotquest.app
+    - api-secure.carrottrack.app
+    - api.carrotquest.app
+    - api.carrotquest.io
+    - api.carrottrack.app
+    - api.dashly.app
+    - api.dashlytrack.app
     - +.adfox.ru
     - +.adfox.yandex.ru
     - +.admetrica.ru
@@ -150,9 +130,29 @@ payload:
     - mc.yango.com
     - pixel.yandex.com
     - report.ap.yandex-net.ru
-    - +.snapads.com
-    - +.amazon-adsystem.com
-    - +.serving-sys.com
+    - +.ads.yahoo.com
+    - +.gemini.yahoo.com
+    - +.ysm.yahoo.com
+    - +.samsungadhub.com
+    - +.samsungads.com
+    - ads-img.mozilla.org
+    - ads.mozilla.org
+    - +.ads-api.duolingo.com
+    - +.analytics.vpc.duolingo.com
+    - +.metrics.duolingo.com
+    - +.e.mindbox.ru
+    - +.g.mindbox.ru
+    - +.s.mindbox.ru
+    - api-js.mindbox.ru
+    - api-ru.mindbox.cloud
+    - api-staging.mindbox.ru
+    - api.mindbox.cloud
+    - api.mindbox.ru
+    - sentry.mindbox.ru
+    - sentry.popmechanic.ru
+    - +.advertising.adobe.com
+    - +.demdex.net
+    - +.tubemogul.com
     - +.ad.mail.ru
     - +.ads.viqeo.tv
     - +.adsadvisor.io

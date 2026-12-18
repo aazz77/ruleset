@@ -2,11 +2,6 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "edu.tinkoff.ru",
-        "education.tbank.ru",
-        "visor.sberbank.ru"
-      ],
       "domain_suffix": [
         "2w.ru",
         "4c.ru",

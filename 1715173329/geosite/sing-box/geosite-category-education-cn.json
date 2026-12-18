@@ -2,11 +2,6 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "moocs.unipus.cn",
-        "opencourse.pku.edu.cn",
-        "study.163.com"
-      ],
       "domain_suffix": [
         "100tal.com",
         "17zuoye.cn",

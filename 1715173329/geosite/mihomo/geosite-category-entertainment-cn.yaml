@@ -6,6 +6,7 @@ payload:
   - +.17173cdn.com
   - +.172mix.com
   - +.17k.com
+  - +.17roco.com
   - +.18183.com
   - +.1905.com
   - +.1958xy.com
@@ -57,14 +58,17 @@ payload:
   - +.61.com
   - +.66rpg.com
   - +.6rooms.com
+  - +.71.am
   - +.71acg.com
   - +.71acg.net
+  - +.71edge.com
   - +.7k7k.com
   - +.7road.com
   - +.91q.com
   - +.97ting.com
   - +.9game.cn
   - +.9xgame.com
+  - +.9xsecndns.cn
   - +.aamgame.com
   - +.aamgame.mobi
   - +.aamgame.net
@@ -77,13 +81,20 @@ payload:
   - +.acfunchina.cn
   - +.acfunchina.com
   - +.acfunchina.net
+  - +.acg.tv
+  - +.acgvideo.com
   - +.activity-wbsj.com
   - +.activity-zhendingtech.com
   - +.ad-cdn.qingting.fm
   - +.ad-cdn.qtfm.cn
+  - +.ad.api.3g.youku.com
+  - +.ad.api.mobile.youku.com
+  - +.ad.m.iqiyi.com
+  - +.ad.mobile.youku.com
   - +.ad.qingting.fm
   - +.ad.qtfm.cn
   - +.ad.tencentmusic.com
+  - +.adashx.ut.youku.com
   - +.adbehavior.ximalaya.com
   - +.adbkwai.com
   - +.adkwai.com
@@ -96,10 +107,14 @@ payload:
   - +.adserviceretry.kugou.com
   - +.adstats.tencentmusic.com
   - +.adukwai.com
+  - +.afp.iqiyi.com
   - +.aichongzoo.cn
   - +.aihst8.com
+  - +.aireads.cn
   - +.aisee.tv
   - +.aixifan.com
+  - +.aki-game.com
+  - +.aki-game2.com
   - +.ali213.net
   - +.aligames.com
   - +.aliwx.com.cn
@@ -107,23 +122,34 @@ payload:
   - +.amemv.cn
   - +.amemv.com
   - +.amemv.net
+  - +.animetamashi.cn
+  - +.animetamashi.com
   - +.anitabi.cn
+  - +.anitama.cn
+  - +.anitama.net
+  - +.anticheatexpert.com
   - +.appeeres.com
   - +.apple.www.letv.com
   - +.arcaea.cn
   - +.ark.letv.com
+  - +.arknights.com
+  - +.arknights.com.cn
   - +.astral-vector.com
   - +.atianqi.com
+  - +.atm.youku.com
   - +.awemeughun.com
   - +.awemeuglang.com
   - +.awemeugsoul.com
   - +.awemeugwave.com
+  - +.b23.tv
   - +.b612kaji.com
   - +.baofeng.com
   - +.baofeng.net
   - +.baozou.com
   - +.baozoumanhua.com
+  - +.battlecare.net
   - +.bbtv.cn
+  - +.bcfmglobal.com
   - +.bemanicn.com
   - +.benghuai.com
   - +.bestv.com.cn
@@ -135,17 +161,45 @@ payload:
   - +.bgwxc.com
   - +.bh3.com
   - +.bhsr.com
+  - +.bigfun.cn
+  - +.bigfunapp.cn
   - +.biji.com
+  - +.bili22.cn
+  - +.bili2233.cn
+  - +.bili23.cn
+  - +.bili33.cn
+  - +.biliapi.com
+  - +.biliapi.net
+  - +.bilibili.cc
+  - +.bilibili.cn
+  - +.bilibili.com
+  - +.bilibili.net
   - +.bilibiligame.cn
   - +.bilibiligame.co
   - +.bilibiligame.net
+  - +.bilibilipay.cn
+  - +.bilibilipay.com
+  - +.bilicdn1.com
+  - +.bilicdn2.com
+  - +.bilicdn3.com
+  - +.bilicdn4.com
+  - +.bilicdn5.com
+  - +.bilicomic.com
+  - +.bilicomics.com
   - +.biligame.co
   - +.biligame.com
   - +.biligame.net
+  - +.biligo.com
+  - +.biliimg.com
+  - +.bilivideo.cn
+  - +.bilivideo.com
+  - +.bilivideo.net
   - +.boxdouyin.com
+  - +.brawlstars.cn
   - +.bsbsb.top
   - +.buke999.com
   - +.bx1k.com
+  - +.c.uaa.iqiyi.com
   - +.cbjq.com
   - +.ccw.site
   - +.cdkeynogap.com
@@ -156,6 +210,14 @@ payload:
   - +.changdunovel.com
   - +.changyou.com
   - +.chat.top
+  - +.chatdrama.cn
+  - +.chatdrama.net
+  - +.chatqidian.cn
+  - +.chatqidian.net
+  - +.chattext.cn
+  - +.chatwrite.net
+  - +.chatxiaoxiang.com
+  - +.chatyuewen.cn
   - +.chinahpsy.com
   - +.chuapp.com
   - +.chunithm.wahlap.com
@@ -164,9 +226,12 @@ payload:
   - +.ciweimao.com
   - +.click.gamersky.com
   - +.click.hunantv.com
+  - +.cloudpush.iqiyi.com
+  - +.codm.com
   - +.colorv.com
   - +.cookicut.com
   - +.cowlevel.net
+  - +.cupid.iqiyi.com
   - +.cy.com
   - +.da.hunantv.com
   - +.da.mgtv.com
@@ -175,6 +240,7 @@ payload:
   - +.ddmogo.com
   - +.debugmode.cn
   - +.dedao.cn
+  - +.dishu3.com
   - +.diyring.cc
   - +.dm5.cn
   - +.dm5.com
@@ -213,10 +279,12 @@ payload:
   - +.dwstatic.com
   - +.e.kuaishou.cn
   - +.e.kuaishou.com
+  - +.e.stat.ykimg.com
   - +.eckwai.com
   - +.ecukwai.com
   - +.edgesrv.com
   - +.edu4399.com
+  - +.ems.youku.com
   - +.faloo.com
   - +.fanqiecopyright.com
   - +.fanqienovel.com
@@ -231,6 +299,7 @@ payload:
   - +.fanxingliveshow.com
   - +.feihuo.com
   - +.fengniao.com
+  - +.ffbuddy.com
   - +.forevernine.com
   - +.fqnovel-op.com
   - +.fqnovel.com
@@ -304,40 +373,67 @@ payload:
   - +.fxt365.com
   - +.g3.letv.com
   - +.gameabc.com
+  - +.gamebonfire.com
   - +.gamediary.cn
   - +.gamedog.cn
+  - +.gameitop.com
   - +.gamelook.com.cn
+  - +.gameloop.com
   - +.gamemei.com
   - +.gameres.com
   - +.gamersky.com
   - +.gamewower.com
   - +.gaoshouyou.com
+  - +.gcloudcs.com
+  - +.gcloudcstest.com
+  - +.gcloudcstestonly.com
+  - +.gclouddolphin.com
+  - +.gcloudsdk.com
+  - +.gcloudsvcs.com
   - +.gcores.com
   - +.gifshow.com
   - +.gitv.cn
   - +.gitv.tv
   - +.gmanhua.com
   - +.goka.top
+  - +.goto-game.com
+  - +.goto-game.mobi
+  - +.goto-game.net.cn
+  - +.goto-game.org
+  - +.gotolink.net
+  - +.gouhuo.qq.com
+  - +.gtgres.com
+  - +.guanggaoad.youku.com
   - +.guoping123.com
   - +.gzlzfm.com
+  - +.h-adashx.ut.youku.com
   - +.haidubooks.com
   - +.haohaowan.net
   - +.happyelements.com
+  - +.happyhlddz.com
+  - +.haydaypop.cn
   - +.hbooker.com
+  - +.hdslb.com
+  - +.hdslb.org
+  - +.hdyxgame.com
   - +.heavenlywind.cc
   - +.heiyan.com
   - +.heiyanimg.com
   - +.hero.com
   - +.heroesports.com
   - +.herogame.com
+  - +.hgto.cc
   - +.hifuntv.com
   - +.hitv.com
+  - +.hkgcloudcs.com
   - +.hkmanga.com
   - +.hnbntv.com
   - +.hongshu.com
+  - +.hongxiu.com
   - +.hotread.com
   - +.huajiao.com
   - +.huanle.com
+  - +.huasheng.cn
   - +.hunaniptv.com
   - +.hunantv.com
   - +.huoshan.com
@@ -357,7 +453,13 @@ payload:
   - +.huoshanzhibo.com
   - +.huoshanzhibo.net
   - +.huya.com
+  - +.hycdn.cn
+  - +.hycdn.com
   - +.hypercachenode.com
+  - +.hypergryph.cn
+  - +.hypergryph.com
+  - +.hypergryph.com.cn
+  - +.hypergryph.net
   - +.hzdtv.tv
   - +.hzman.net
   - +.i3839.com
@@ -370,10 +472,13 @@ payload:
   - +.iesdouyin.net
   - +.ieshuodong.cn
   - +.ieshuodong.net
+  - +.ifacelog.iqiyi.com
   - +.igetget.cn
   - +.igetget.com
   - +.ign.com.cn
   - +.ihaohaoxuexi.com
+  - +.ihappystudio.cn
+  - +.ihappystudio.com
   - +.ihst8.com
   - +.ihuoshanimg.com
   - +.ihuoshanlive.com
@@ -381,12 +486,15 @@ payload:
   - +.ihuoshanvod.com
   - +.ihykb.com
   - +.ikstatic.cn
+  - +.im9.com
   - +.img-space.com
   - +.img4399.com
   - +.imgo.tv
   - +.inke.cn
   - +.inkuai.com
   - +.inkwai.com
+  - +.iqiyi.com
+  - +.iqiyipic.com
   - +.ishuqi.com
   - +.ituchong.com
   - +.ja.gamersky.com
@@ -438,6 +546,12 @@ payload:
   - +.kugouvoice.com
   - +.kugouyouth.com
   - +.kujiang.com
+  - +.kumiao.com
+  - +.kurobbs.com
+  - +.kurogame.com
+  - +.kurogame.xyz
+  - +.kurogames-ads.com
+  - +.kurogames.com
   - +.kuwo.cn
   - +.kuyin123.com
   - +.kuyinxiu.com
@@ -448,6 +562,7 @@ payload:
   - +.kwaiying.com
   - +.kwaizt.com
   - +.kwimgs.com
+  - +.labycore.cn
   - +.laifeng.com
   - +.langrenclub.com
   - +.laohu.com
@@ -476,11 +591,18 @@ payload:
   - +.lovengame.com
   - +.lrts.me
   - +.lsplayer.com
+  - +.lstat.youku.com
+  - +.ludosuperstar.cn
+  - +.ludoworld.net
   - +.luojilab.com
   - +.lz310.com
   - +.lzpipi.com
   - +.m1905.cn
   - +.m1905.com
+  - +.mahjongai.net
+  - +.mahjongcup.cn
+  - +.mahjongcup.com
+  - +.mahjongcup.net
   - +.mail4399.com
   - +.maimai.wahlap.com
   - +.maindown4399.com
@@ -489,30 +611,44 @@ payload:
   - +.manbenapi.com
   - +.manhuaren.com
   - +.manmankan.com
+  - +.maoer.com
+  - +.maoercdn.com
   - +.max-c.com
   - +.maxadmin.cn
   - +.maxjia.com
+  - +.mbdlog.iqiyi.com
   - +.me4399.com
+  - +.metalrevolution.com
   - +.mfuns.cn
   - +.mfuns.net
   - +.mgtv.com
   - +.mhystatic.com
   - +.mhyurl.cn
   - +.miaopai.com
+  - +.midasbuy.com
   - +.mihayo.com
   - +.mihayou.com
   - +.mihoyo.com
   - +.mihoyocg.com
   - +.mihoyogift.com
   - +.mihoyomall.com
+  - +.mincdn.com
+  - +.missevan.com
   - +.miyoushe.com
+  - +.mobilemsg.youku.com
   - +.mogoo.com
   - +.mojidoc.com
   - +.monitor.music.qq.com
   - +.morefreegame.com
   - +.motie.com
   - +.motieimg.com
+  - +.msg.video.qiyi.com
+  - +.msg.youku.com
+  - +.msg2.video.qiyi.com
   - +.msstatic.com
+  - +.mszdld.cn
+  - +.mszdld.com
+  - +.mszdld.net
   - +.mtime.cn
   - +.mtime.com
   - +.mting.info
@@ -522,11 +658,14 @@ payload:
   - +.my4399.com
   - +.mysiteres.com
   - +.nadianshi.com
+  - +.nagcloudcs.com
   - +.nalrer.cn
   - +.natfrp.com
   - +.news.yxrb.net
   - +.newstjk.com
+  - +.nextstudios.com
   - +.nextvid.net
+  - +.nextworkshop.net
   - +.nikkigames.cn
   - +.nikkigames.com.cn
   - +.novelfm.com
@@ -534,18 +673,31 @@ payload:
   - +.novelfmstatic.com
   - +.novelfmvod.com
   - +.nzsiteres.com
+  - +.octavedge.com
   - +.open-douyin.com
+  - +.p-log.ykimg.com
   - +.papegames.cn
   - +.papegames.com
+  - +.passport-log.youku.com
   - +.pearvideo.com
   - +.phira.cn
   - +.pipi.cn
+  - +.pl.youku.com
   - +.playcool.com
   - +.podcast.xyz
+  - +.policy.video.iqiyi.com
   - +.ppkankan01.com
   - +.pplive.cn
   - +.pplive.com
+  - +.pps.tv
+  - +.ppsimg.com
   - +.pptv.com
+  - +.proximabeta.com
+  - +.pubghelper.com
+  - +.pubgno1.cn
+  - +.pubgtool.com
+  - +.qdmm.com
+  - +.qidian.com
   - +.qimao.com
   - +.qingque.cn
   - +.qingting.fm
@@ -555,30 +707,49 @@ payload:
   - +.qishui.com.cn
   - +.qishuimusic.cn
   - +.qishuimusic.com.cn
+  - +.qiyi.com
+  - +.qiyipic.com
   - +.qm989.com
   - +.qmniu.com
   - +.qq163.com
   - +.qq163.net
+  - +.qqgameapp.com
   - +.qqmusic.com
   - +.qqtf.com
   - +.qtfm.cn
   - +.quehu.com
   - +.qwapp.top
   - +.qwdjapp.com
+  - +.qy.net
   - +.qznovel.com
   - +.qznovelpic.com
   - +.qznovelstatic.com
   - +.qznovelvod.com
+  - +.readnovel.com
+  - +.realcybertron.com
   - +.report.tencentmusic.com
   - +.res.hunantv.com
+  - +.rmwxgame.com
+  - +.ro.com
+  - +.roblox.cn
+  - +.roblox.qq.com
+  - +.robloxdev.cn
+  - +.roco.qq.com
+  - +.rongshuxia.com
   - +.rrmj.plus
   - +.rrsp.app
   - +.rrsp.com.cn
   - +.ruyi.cn
+  - +.s-adashx.ut.youku.com
   - +.sanguosha.cn
   - +.sanguosha.com
   - +.sao.cn
   - +.saolife.com
+  - +.sccreator.cn
+  - +.sccreators.cn
+  - +.scescdn.cn
+  - +.scid.cn
+  - +.scsentry.cn
   - +.sdo.com
   - +.seasungames.cn
   - +.seasungames.com
@@ -597,19 +768,40 @@ payload:
   - +.shuqistat.com
   - +.shyxhy.com
   - +.singworld.net
+  - +.skland.com
+  - +.skland.net
+  - +.skydweller.cn
   - +.sl916.com
   - +.smgbb.cn
+  - +.soku.com
   - +.sqreader.com
   - +.stat.y.qq.com
+  - +.stat.youku.com
+  - +.statis.api.3g.youku.com
   - +.supercachenet.com
   - +.supercachenode.com
+  - +.supercellcommunity.cn
+  - +.supercellsupport.cn
+  - +.syxlgame.com
   - +.tadu.com
   - +.taihe.com
   - +.taihemusic.cn
   - +.tanwan.com
   - +.taomee.com
+  - +.tapapks.com
+  - +.tapimg.com
+  - +.tapimg.net
+  - +.taptap.cn
+  - +.taptap.com
+  - +.taptapdada.com
+  - +.tcfmglobal.com
+  - +.tencent-gcloud.com
   - +.tencentmusic.com
+  - +.tencentstart.com
   - +.testplus.cn
+  - +.texasholdemcup.cn
+  - +.texasholdemcup.com
+  - +.texasholdemcup.net
   - +.tgbus.com
   - +.tgk-wcaime.wahlap.com
   - +.tgpro.top
@@ -618,10 +810,13 @@ payload:
   - +.themisweeps.com
   - +.tiancity.com
   - +.tiancitycdn.com
+  - +.timibase.com
+  - +.tingbook.com
   - +.tingmall.com
   - +.tmead.y.qq.com
   - +.tmeadcomm.y.qq.com
   - +.tuchong.com
+  - +.tudou.com
   - +.tuer123.com
   - +.tuyoo.com
   - +.twyx.cn
@@ -631,8 +826,11 @@ payload:
   - +.ultimatemusic.cn
   - +.ultracachenode.com
   - +.umiwi.com
+  - +.updream.cn
   - +.v3mh.com
+  - +.v6-adashx.ut.youku.com
   - +.vgtime.com
+  - +.videoxiaoyouxi.com
   - +.vistopia.com.cn
   - +.viviv.com
   - +.vrzwk.cn
@@ -647,8 +845,13 @@ payload:
   - +.wasu.cn
   - +.wasu.tv
   - +.wasumedia.cn
+  - +.wcbygame.com
   - +.we4399.com
   - +.webgame163.com
+  - +.wegame.com
+  - +.wegame.com.cn
+  - +.wegameplus.com
+  - +.werepository.com.cn
   - +.winegame.net
   - +.wmbd.gamersky.com
   - +.wmsj.cn
@@ -660,19 +863,29 @@ payload:
   - +.wsukwai.com
   - +.wting.info
   - +.wtzw.com
+  - +.wutheringwaves.cn
   - +.xcz.im
   - +.xczim.com
+  - +.xd.cn
+  - +.xd.com
+  - +.xdcdn.net
   - +.xhlsgs.com
   - +.xiaoheihe.cn
   - +.xiaoyuzhoufm.com
   - +.ximalaya.com
+  - +.xindong.com
   - +.xinlishumeng.com
   - +.xinwuji.com
   - +.xishanju.com
   - +.xiu123.cn
   - +.xmcdn.com
+  - +.xn--owtw8cc49ajfl.cn
   - +.xoyo.com
   - +.xoyocdn.com
+  - +.xs.cn
+  - +.xs8.cn
+  - +.xxsy.net
+  - +.xxsypro.com
   - +.xyys.com
   - +.xyzcdn.net
   - +.xyzfm.link
@@ -689,30 +902,43 @@ payload:
   - +.yingxiong.com
   - +.yiyouliao.com
   - +.yjwujian.cn
+  - +.yk-ssp.ad.youku.com
+  - +.ykad-data.youku.com
+  - +.ykimg.com
+  - +.yo9.com
   - +.yokagames.com
   - +.yokaverse.com
   - +.youba.com
+  - +.youku.com
+  - +.youkuhonor.com
   - +.youxibao.com
   - +.youxichaguan.com
   - +.youxiniao.com
   - +.youxiputao.com
   - +.youxituoluo.com
   - +.yuanshen.com
+  - +.yuewen.com
+  - +.yxdmgame.com
   - +.yxdown.com
   - +.yxhapi.com
   - +.yxhhdl.com
   - +.yxhimg.com
+  - +.yximg.cn
   - +.yximgs.com
+  - +.yxwsgame.com
   - +.yy.com
   - +.yyeshop.cn
   - +.yysls.cn
   - +.yystatic.com
   - +.yystv.cn
+  - +.yzyxgame.com
+  - +.zcjbgame.com
   - +.zhanqi.tv
   - +.zhibo8.cc
   - +.zhibo8.com
   - +.zhulang.com
   - +.zhuoyou.com
+  - +.zhuoyuegame.com
   - +.zjshulong.com
   - +.zongheng.com
   - +.zt-g.com
@@ -740,3 +966,4 @@ payload:
   - rtlog5-applog-hl.fqnovel.com
   - rtlog5-applog.fqnovel.com
   - wlog.kuaishou.com
+  - ykimg.alicdn.com

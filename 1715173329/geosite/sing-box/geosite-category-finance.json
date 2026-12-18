@@ -3,8 +3,6 @@
   "rules": [
     {
       "domain": [
-        "edu.tinkoff.ru",
-        "education.tbank.ru",
         "standchartbank.sc.omtrdc.net",
         "standchartbank.tt.omtrdc.net",
         "visor.sberbank.ru"

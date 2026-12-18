@@ -2,10 +2,6 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "developers.facebook.com",
-        "fbcdn-a.akamaihd.net"
-      ],
       "domain_suffix": [
         "aboutfacebook.com",
         "accessfacebookfromschool.com",

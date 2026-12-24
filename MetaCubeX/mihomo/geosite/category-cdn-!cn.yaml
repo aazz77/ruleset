@@ -97,9 +97,9 @@ payload:
     - +.llnwi.net
     - +.pagecdn.com
     - +.pagecdn.io
-    - +.quantil.com
-    - +.stackpath.com
-    - +.stackpath.dev
+    - +.vrcdn.cloud
+    - +.vrcdn.live
+    - +.vrcdn.video
     - +.cdn77.com
     - +.cdn77.org
     - +.argotunnel.com
@@ -159,9 +159,9 @@ payload:
     - +.cloudflare-ipfs.com
     - +.imgix.com
     - +.imgix.net
-    - +.vrcdn.cloud
-    - +.vrcdn.live
-    - +.vrcdn.video
+    - +.quantil.com
+    - +.stackpath.com
+    - +.stackpath.dev
     - +.akamai.co.kr
     - +.one.one.one
     - +.accdn.com.cn

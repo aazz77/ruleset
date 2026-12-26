@@ -1,4 +1,7 @@
 payload:
+  - +.gle
+  - +.goog
+  - +.google
   - +.000webhost.com
   - +.0rz.tw
   - +.1-apple.com.tw
@@ -2966,7 +2969,6 @@ payload:
   - +.pixiv.org
   - +.pixivsketch.net
   - +.pixnet.net
-  - +.pki.goog
   - +.pkqjiasu.com
   - +.pkuanvil.com
   - +.placemix.com
@@ -3778,7 +3780,6 @@ payload:
   - +.tracfone.com
   - +.tradeup.com
   - +.tradingview.com
-  - +.translate.goog
   - +.transparency.org
   - +.treemall.com.tw
   - +.trendsmap.com
@@ -3952,7 +3953,6 @@ payload:
   - +.uscg.mil
   - +.uscnpm.org
   - +.use.typekit.net
-  - +.usercontent.goog
   - +.usfk.mil
   - +.usma.edu
   - +.usno.navy.mil
@@ -4135,6 +4135,7 @@ payload:
   - +.weijingsheng.org
   - +.weiming.info
   - +.weisuo.ws
+  - +.welib.gl
   - +.welt.de
   - +.wemigrate.org
   - +.wengewang.org

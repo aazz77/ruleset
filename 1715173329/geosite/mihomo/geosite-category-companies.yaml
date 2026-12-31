@@ -263,6 +263,7 @@ payload:
   - +.ads.yandex.ru
   - +.ads.youtube.com
   - +.adsadvisor.io
+  - +.adsbygoogle.com
   - +.adsense.com
   - +.adsensecustomsearchads.com
   - +.adsenseformobileapps.com
@@ -3619,6 +3620,7 @@ payload:
   - +.googlefiber.com
   - +.googlefiber.net
   - +.googlefinland.com
+  - +.googlegroups.com
   - +.googlemail.com
   - +.googlemaps.com
   - +.googleoptimize-cn.com
